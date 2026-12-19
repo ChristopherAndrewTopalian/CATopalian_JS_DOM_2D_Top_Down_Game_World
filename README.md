@@ -3,6 +3,10 @@ A very easy JavaScript Game Engine that is based entirely on Document Object Mod
 
 ---
 
+Video: https://www.youtube.com/watch?v=KBfD9I_O3ts
+
+---
+
 ### How to Download this App
 1. Click the green Code Button on this github page
 2. Choose Download ZIP
