@@ -3,6 +3,10 @@ A very easy JavaScript Game Engine that is based entirely on Document Object Mod
 
 ---
 
+![001](src/media/textures/screenshots/001.webp)  
+
+![002](src/media/textures/screenshots/002.webp)
+
 Video: https://www.youtube.com/watch?v=KBfD9I_O3ts
 
 ---
